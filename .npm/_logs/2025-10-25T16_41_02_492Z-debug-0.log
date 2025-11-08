@@ -1,0 +1,241 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.4
+2 info using node@v21.7.3
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/container/.npmrc
+5 silly config load:file:/usr/local/etc/npmrc
+6 verbose title npm install discord.js express axios fs node-fetch@2 fs-extra
+7 verbose argv "install" "discord.js" "express" "axios" "fs" "node-fetch@2" "fs-extra"
+8 verbose logfile logs-max:10 dir:/home/container/.npm/_logs/2025-10-25T16_41_02_492Z-
+9 verbose logfile /home/container/.npm/_logs/2025-10-25T16_41_02_492Z-debug-0.log
+10 silly logfile start cleaning logs, removing 1 files
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest axios@^1.11.0
+15 silly packumentCache full:https://registry.npmjs.org/axios cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 155ms
+17 http fetch GET 200 https://registry.npmjs.org/axios 129ms (cache updated)
+18 silly packumentCache full:https://registry.npmjs.org/axios set size:undefined disposed:false
+19 silly fetch manifest discord.js@^14.22.1
+20 silly packumentCache full:https://registry.npmjs.org/discord.js cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/discord.js 149ms (cache updated)
+22 silly packumentCache full:https://registry.npmjs.org/discord.js set size:undefined disposed:false
+23 silly fetch manifest express@^4.21.2
+24 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/express 52ms (cache updated)
+26 silly packumentCache full:https://registry.npmjs.org/express set size:undefined disposed:false
+27 silly fetch manifest fs@^0.0.1-security
+28 silly packumentCache full:https://registry.npmjs.org/fs cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/fs 34ms (cache revalidated)
+30 silly packumentCache full:https://registry.npmjs.org/fs set size:4513 disposed:false
+31 silly fetch manifest fs-extra@^11.3.1
+32 silly packumentCache full:https://registry.npmjs.org/fs-extra cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/fs-extra 29ms (cache updated)
+34 silly packumentCache full:https://registry.npmjs.org/fs-extra set size:undefined disposed:false
+35 silly fetch manifest node-fetch@2
+36 silly packumentCache full:https://registry.npmjs.org/node-fetch cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/node-fetch 35ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/node-fetch set size:896010 disposed:false
+39 silly fetch manifest encoding@^0.1.0
+40 silly packumentCache full:https://registry.npmjs.org/encoding cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/encoding 28ms (cache revalidated)
+42 silly packumentCache full:https://registry.npmjs.org/encoding set size:17833 disposed:false
+43 silly placeDep ROOT axios@1.12.2 REPLACE for:  want: ^1.11.0
+44 silly placeDep ROOT discord.js@14.24.0 REPLACE for:  want: ^14.22.1
+45 silly placeDep ROOT express@4.21.2 REPLACE for:  want: ^4.21.2
+46 silly placeDep ROOT fs@0.0.1-security REPLACE for:  want: ^0.0.1-security
+47 silly placeDep ROOT fs-extra@11.3.2 REPLACE for:  want: ^11.3.1
+48 silly placeDep ROOT node-fetch@2.7.0 REPLACE for:  want: 2
+49 silly fetch manifest fast-deep-equal@3.1.3
+50 silly packumentCache full:https://registry.npmjs.org/fast-deep-equal cache-miss
+51 silly fetch manifest discord-api-types@^0.38.31
+52 silly packumentCache full:https://registry.npmjs.org/discord-api-types cache-miss
+53 silly fetch manifest @discordjs/builders@^1.13.0
+54 silly packumentCache full:https://registry.npmjs.org/@discordjs%2fbuilders cache-miss
+55 http fetch GET 200 https://registry.npmjs.org/fast-deep-equal 46ms (cache revalidated)
+56 silly packumentCache full:https://registry.npmjs.org/fast-deep-equal set size:48634 disposed:false
+57 silly fetch manifest @discordjs/formatters@^0.6.1
+58 silly packumentCache full:https://registry.npmjs.org/@discordjs%2fformatters cache-miss
+59 http fetch GET 200 https://registry.npmjs.org/@discordjs%2fformatters 160ms (cache updated)
+60 silly packumentCache full:https://registry.npmjs.org/@discordjs%2fformatters set size:undefined disposed:false
+61 http fetch GET 200 https://registry.npmjs.org/@discordjs%2fbuilders 273ms (cache updated)
+62 silly packumentCache full:https://registry.npmjs.org/@discordjs%2fbuilders set size:undefined disposed:false
+63 http fetch GET 200 https://registry.npmjs.org/discord-api-types 333ms (cache updated)
+64 silly packumentCache full:https://registry.npmjs.org/discord-api-types set size:undefined disposed:false
+65 silly placeDep ROOT @discordjs/builders@1.13.0 OK for: discord.js@14.24.0 want: ^1.13.0
+66 silly placeDep ROOT @discordjs/formatters@0.6.1 OK for: discord.js@14.24.0 want: ^0.6.1
+67 silly placeDep ROOT discord-api-types@0.38.31 REPLACE for: discord.js@14.24.0 want: ^0.38.31
+68 silly placeDep ROOT fast-deep-equal@3.1.3 OK for: discord.js@14.24.0 want: 3.1.3
+69 silly fetch manifest ts-mixer@^6.0.4
+70 silly packumentCache full:https://registry.npmjs.org/ts-mixer cache-miss
+71 silly fetch manifest fast-deep-equal@^3.1.3
+72 silly packumentCache full:https://registry.npmjs.org/fast-deep-equal cache-hit
+73 silly fetch manifest @sapphire/shapeshift@^4.0.0
+74 silly packumentCache full:https://registry.npmjs.org/@sapphire%2fshapeshift cache-miss
+75 http fetch GET 200 https://registry.npmjs.org/ts-mixer 79ms (cache revalidated)
+76 silly packumentCache full:https://registry.npmjs.org/ts-mixer set size:186053 disposed:false
+77 http fetch GET 200 https://registry.npmjs.org/@sapphire%2fshapeshift 94ms (cache updated)
+78 silly packumentCache full:https://registry.npmjs.org/@sapphire%2fshapeshift set size:undefined disposed:false
+79 silly placeDep ROOT @sapphire/shapeshift@4.0.0 OK for: @discordjs/builders@1.13.0 want: ^4.0.0
+80 silly placeDep ROOT ts-mixer@6.0.4 OK for: @discordjs/builders@1.13.0 want: ^6.0.4
+81 silly fetch manifest lodash@^4.17.21
+82 silly packumentCache full:https://registry.npmjs.org/lodash cache-miss
+83 http fetch GET 200 https://registry.npmjs.org/lodash 36ms (cache updated)
+84 silly packumentCache full:https://registry.npmjs.org/lodash set size:undefined disposed:false
+85 silly placeDep ROOT lodash@4.17.21 OK for: @sapphire/shapeshift@4.0.0 want: ^4.17.21
+86 silly reify mark retired [ '/home/container/node_modules/@discordjs/builders' ]
+87 silly reify mark retired [ '/home/container/node_modules/axios' ]
+88 silly reify mark retired [ '/home/container/node_modules/discord-api-types' ]
+89 silly reify mark retired [ '/home/container/node_modules/discord.js' ]
+90 silly reify mark retired [ '/home/container/node_modules/fs-extra' ]
+91 silly reify moves {
+91 silly reify   '/home/container/node_modules/@discordjs/builders': '/home/container/node_modules/@discordjs/.builders-0rURmu76',
+91 silly reify   '/home/container/node_modules/axios': '/home/container/node_modules/.axios-uoh4i5Su',
+91 silly reify   '/home/container/node_modules/discord-api-types': '/home/container/node_modules/.discord-api-types-mSRmK4Q8',
+91 silly reify   '/home/container/node_modules/discord.js': '/home/container/node_modules/.discord.js-PAVAWahc',
+91 silly reify   '/home/container/node_modules/fs-extra': '/home/container/node_modules/.fs-extra-BSETutz6'
+91 silly reify }
+92 silly audit bulk request {
+92 silly audit   '@discordjs/collection': [ '1.5.3', '2.1.1' ],
+92 silly audit   '@discordjs/rest': [ '2.6.0' ],
+92 silly audit   '@discordjs/util': [ '1.1.1' ],
+92 silly audit   '@discordjs/ws': [ '1.2.3' ],
+92 silly audit   '@sapphire/async-queue': [ '1.5.5' ],
+92 silly audit   '@sapphire/snowflake': [ '3.5.3' ],
+92 silly audit   '@types/node': [ '24.0.3' ],
+92 silly audit   '@types/ws': [ '8.18.1' ],
+92 silly audit   '@vladfrangu/async_event_emitter': [ '2.4.6' ],
+92 silly audit   accepts: [ '1.3.8' ],
+92 silly audit   'array-flatten': [ '1.1.1' ],
+92 silly audit   asynckit: [ '0.4.0' ],
+92 silly audit   'body-parser': [ '1.20.3' ],
+92 silly audit   bytes: [ '3.1.2' ],
+92 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+92 silly audit   'call-bound': [ '1.0.4' ],
+92 silly audit   'combined-stream': [ '1.0.8' ],
+92 silly audit   'content-disposition': [ '0.5.4' ],
+92 silly audit   'content-type': [ '1.0.5' ],
+92 silly audit   cookie: [ '0.7.1' ],
+92 silly audit   'cookie-signature': [ '1.0.6' ],
+92 silly audit   debug: [ '2.6.9' ],
+92 silly audit   'delayed-stream': [ '1.0.0' ],
+92 silly audit   depd: [ '2.0.0' ],
+92 silly audit   destroy: [ '1.2.0' ],
+92 silly audit   'dunder-proto': [ '1.0.1' ],
+92 silly audit   'ee-first': [ '1.1.1' ],
+92 silly audit   encodeurl: [ '2.0.0', '1.0.2' ],
+92 silly audit   'es-define-property': [ '1.0.1' ],
+92 silly audit   'es-errors': [ '1.3.0' ],
+92 silly audit   'es-object-atoms': [ '1.1.1' ],
+92 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+92 silly audit   'escape-html': [ '1.0.3' ],
+92 silly audit   etag: [ '1.8.1' ],
+92 silly audit   finalhandler: [ '1.3.1' ],
+92 silly audit   'follow-redirects': [ '1.15.9' ],
+92 silly audit   'form-data': [ '4.0.4' ],
+92 silly audit   forwarded: [ '0.2.0' ],
+92 silly audit   fresh: [ '0.5.2' ],
+92 silly audit   'function-bind': [ '1.1.2' ],
+92 silly audit   'get-intrinsic': [ '1.3.0' ],
+92 silly audit   'get-proto': [ '1.0.1' ],
+92 silly audit   gopd: [ '1.2.0' ],
+92 silly audit   'graceful-fs': [ '4.2.11' ],
+92 silly audit   'has-symbols': [ '1.1.0' ],
+92 silly audit   'has-tostringtag': [ '1.0.2' ],
+92 silly audit   hasown: [ '2.0.2' ],
+92 silly audit   'http-errors': [ '2.0.0' ],
+92 silly audit   'iconv-lite': [ '0.4.24' ],
+92 silly audit   inherits: [ '2.0.4' ],
+92 silly audit   'ipaddr.js': [ '1.9.1' ],
+92 silly audit   jsonfile: [ '6.1.0' ],
+92 silly audit   'lodash.snakecase': [ '4.1.1' ],
+92 silly audit   'magic-bytes.js': [ '1.12.1' ],
+92 silly audit   'math-intrinsics': [ '1.1.0' ],
+92 silly audit   'media-typer': [ '0.3.0' ],
+92 silly audit   'merge-descriptors': [ '1.0.3' ],
+92 silly audit   methods: [ '1.1.2' ],
+92 silly audit   mime: [ '1.6.0' ],
+92 silly audit   'mime-db': [ '1.52.0' ],
+92 silly audit   'mime-types': [ '2.1.35' ],
+92 silly audit   ms: [ '2.0.0', '2.1.3' ],
+92 silly audit   negotiator: [ '0.6.3' ],
+92 silly audit   'object-inspect': [ '1.13.4' ],
+92 silly audit   'on-finished': [ '2.4.1' ],
+92 silly audit   parseurl: [ '1.3.3' ],
+92 silly audit   'path-to-regexp': [ '0.1.12' ],
+92 silly audit   'proxy-addr': [ '2.0.7' ],
+92 silly audit   'proxy-from-env': [ '1.1.0' ],
+92 silly audit   qs: [ '6.13.0' ],
+92 silly audit   'range-parser': [ '1.2.1' ],
+92 silly audit   'raw-body': [ '2.5.2' ],
+92 silly audit   'safe-buffer': [ '5.2.1' ],
+92 silly audit   'safer-buffer': [ '2.1.2' ],
+92 silly audit   send: [ '0.19.0' ],
+92 silly audit   'serve-static': [ '1.16.2' ],
+92 silly audit   setprototypeof: [ '1.2.0' ],
+92 silly audit   'side-channel': [ '1.1.0' ],
+92 silly audit   'side-channel-list': [ '1.0.0' ],
+92 silly audit   'side-channel-map': [ '1.0.1' ],
+92 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+92 silly audit   statuses: [ '2.0.1' ],
+92 silly audit   toidentifier: [ '1.0.1' ],
+92 silly audit   tr46: [ '0.0.3' ],
+92 silly audit   tslib: [ '2.8.1' ],
+92 silly audit   'type-is': [ '1.6.18' ],
+92 silly audit   undici: [ '6.21.3' ],
+92 silly audit   'undici-types': [ '7.8.0' ],
+92 silly audit   universalify: [ '2.0.1' ],
+92 silly audit   unpipe: [ '1.0.0' ],
+92 silly audit   'utils-merge': [ '1.0.1' ],
+92 silly audit   vary: [ '1.1.2' ],
+92 silly audit   'webidl-conversions': [ '3.0.1' ],
+92 silly audit   'whatwg-url': [ '5.0.0' ],
+92 silly audit   ws: [ '8.18.2' ],
+92 silly audit   axios: [ '1.12.2' ],
+92 silly audit   'discord.js': [ '14.24.0' ],
+92 silly audit   express: [ '4.21.2' ],
+92 silly audit   fs: [ '0.0.1-security' ],
+92 silly audit   'fs-extra': [ '11.3.2' ],
+92 silly audit   'node-fetch': [ '2.7.0' ],
+92 silly audit   '@discordjs/builders': [ '1.13.0' ],
+92 silly audit   '@discordjs/formatters': [ '0.6.1' ],
+92 silly audit   'discord-api-types': [ '0.38.31' ],
+92 silly audit   'fast-deep-equal': [ '3.1.3' ],
+92 silly audit   '@sapphire/shapeshift': [ '4.0.0' ],
+92 silly audit   'ts-mixer': [ '6.0.4' ],
+92 silly audit   lodash: [ '4.17.21' ]
+92 silly audit }
+93 http cache fs-extra@https://registry.npmjs.org/fs-extra/-/fs-extra-11.3.2.tgz 0ms (cache hit)
+94 http cache discord-api-types@https://registry.npmjs.org/discord-api-types/-/discord-api-types-0.38.31.tgz 0ms (cache hit)
+95 http cache discord.js@https://registry.npmjs.org/discord.js/-/discord.js-14.24.0.tgz 0ms (cache hit)
+96 http cache axios@https://registry.npmjs.org/axios/-/axios-1.12.2.tgz 0ms (cache hit)
+97 http cache @discordjs/builders@https://registry.npmjs.org/@discordjs/builders/-/builders-1.13.0.tgz 1ms (cache hit)
+98 silly tarball no local data for fs-extra@https://registry.npmjs.org/fs-extra/-/fs-extra-11.3.2.tgz. Extracting by manifest.
+99 silly tarball no local data for discord-api-types@https://registry.npmjs.org/discord-api-types/-/discord-api-types-0.38.31.tgz. Extracting by manifest.
+100 silly tarball no local data for discord.js@https://registry.npmjs.org/discord.js/-/discord.js-14.24.0.tgz. Extracting by manifest.
+101 silly tarball no local data for axios@https://registry.npmjs.org/axios/-/axios-1.12.2.tgz. Extracting by manifest.
+102 silly tarball no local data for @discordjs/builders@https://registry.npmjs.org/@discordjs/builders/-/builders-1.13.0.tgz. Extracting by manifest.
+103 http fetch GET 200 https://registry.npmjs.org/fs-extra/-/fs-extra-11.3.2.tgz 96ms (cache miss)
+104 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 133ms
+105 silly audit report {}
+106 http fetch GET 200 https://registry.npmjs.org/@discordjs/builders/-/builders-1.13.0.tgz 184ms (cache miss)
+107 http fetch GET 200 https://registry.npmjs.org/axios/-/axios-1.12.2.tgz 251ms (cache miss)
+108 http fetch GET 200 https://registry.npmjs.org/discord.js/-/discord.js-14.24.0.tgz 355ms (cache miss)
+109 http fetch GET 200 https://registry.npmjs.org/discord-api-types/-/discord-api-types-0.38.31.tgz 480ms (cache miss)
+110 silly CHANGE node_modules/fs-extra
+111 silly CHANGE node_modules/discord.js
+112 silly CHANGE node_modules/discord-api-types
+113 silly CHANGE node_modules/axios
+114 silly CHANGE node_modules/@discordjs/builders
+115 verbose cwd /home/container
+116 verbose os Linux 6.8.0-1035-oracle
+117 verbose node v21.7.3
+118 verbose npm  v10.9.4
+119 notice
+119 notice New [31mmajor[39m version of npm available! [31m10.9.4[39m -> [34m11.6.2[39m
+119 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.6.2[39m
+119 notice To update run: [4mnpm install -g npm@11.6.2[24m
+119 notice  { force: true, [Symbol(proc-log.meta)]: true }
+120 verbose exit 0
+121 info ok

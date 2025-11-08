@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "axios": "^1.12.2",
+    "discord.js": "^14.24.0",
+    "express": "^4.21.2",
+    "fs": "^0.0.1-security",
+    "fs-extra": "^11.3.2",
+    "node-fetch": "^2.7.0"
+  }
+}
